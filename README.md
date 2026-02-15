@@ -28,3 +28,16 @@ El simulador permite gestionar dinámicamente bloques de memoria física y asign
 
 ---
 
+## Explicación de los Algoritmos
+
+### 1. Best Fit (Mejor Ajuste)
+Este algoritmo recorre toda la lista de bloques libres y asigna el proceso al bloque más pequeño posible que sea lo suficientemente grande para contenerlo.
+* **Objetivo:** Minimizar el desperdicio de memoria dentro de un bloque individual.
+* **Resultado típico:** Suele dejar fragmentos de memoria muy pequeños (huecos) que a menudo son difíciles de utilizar por otros procesos después.
+
+### 2. Worst Fit (Peor Ajuste)
+Contrario al Best Fit, este algoritmo asigna el proceso al bloque de memoria más grande disponible.
+* **Objetivo:** Evitar la creación de fragmentos minúsculos.
+* **Resultado típico:** Al usar el bloque más grande, el espacio sobrante suele ser lo suficientemente grande como para albergar un nuevo proceso en el futuro.
+
+---
